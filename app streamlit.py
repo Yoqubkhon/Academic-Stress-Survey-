@@ -4,11 +4,9 @@ from datetime import datetime
 import sys
 import os
 
-
-# -------- REQUIRED VARIABLE TYPES --------
+# ---------------- DATA ----------------
 version_float = 1.1
 
-# -------- QUESTIONS --------
 questions = [
     {"q": "How many hours per day do you spend on your smartphone?",
      "opts": [("Less than 1 hour",0),("1-2 hours",1),("3-4 hours",2),("5-6 hours",3),("More than 6 hours",4)]},
@@ -50,7 +48,6 @@ psych_states = {
     "High Digital Overload": (41, 50),
     "Severe Digital Burnout Risk": (51, 60),
 }
-
 # ---------------- HELPERS ----------------
 def validate_name(name: str) -> bool:
     return len(name.strip()) > 0 and not any(c.isdigit() for c in name)
